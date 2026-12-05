@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Leiming 👋
 
-<!--
-**leiming-878/leiming-878** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at the University of Auckland (graduating 2027), interested in software development and cyber security.
 
-Here are some ideas to get you started:
+## 🛠 Tech I work with
+- **Languages:** C#, Python, Java, JavaScript, HTML/CSS
+- **Frameworks:** ASP.NET Core, .NET
+- **Tools:** Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently learning
+- Microsoft Azure Fundamentals (AZ-900)
+- Hands on security practice on [TryHackMe](https://tryhackme.com/p/leiming878)
+- Contributing to open source projects
+
+## 📫 Connect with me
+- [LinkedIn](https://www.linkedin.com/in/leiming-zhao-568ba3448)
